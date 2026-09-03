@@ -73,6 +73,18 @@ FAQ + 상품 + 리뷰 기반 RAG 챗봇, 이미지 검색, RAGAs 정량 평가�
 
 ---
 
+## 🟤 AIF-C01-rag-assistant
+
+AWS AIF-C01 스터디 노트 기반 RAG 시스템. 제품이 아니라 **DB·검색 내부 동작을 파고든 연구형 프로젝트** — 인덱스 알고리즘, 청킹 전략, 하이브리드 검색, Reranking, 쿼리 최적화까지 6단계 실험으로 가설을 세우고 숫자로 검증했다.
+
+- **[AIF-C01-rag-assistant](https://github.com/HyeonBin0118/AIF-C01-rag-assistant)**
+  `PostgreSQL` `pgvector` `BGE-M3` `BM25` `Cross-encoder Reranker` `RAGAs` `OpenAI API` `Docker`
+  · HNSW vs IVFFlat 벤치마크 — Brute-force 대비 최대 170배 지연 개선, Seq Scan 폴백 버그 직접 발견·수정
+  · 청킹 전략 3종(구조 기반/fixed-size/semantic) 비교 — 원본 구조를 따르는 청킹이 Recall@3 100% 달성
+  · 하이브리드 검색(BM25+벡터, RRF 직접 구현) + Reranking → MRR 0.85 → 0.90 개선
+  · RAGAs 파이프라인 평가 — Faithfulness 0.975, Context Precision 0.992
+
+---
 ## 🔴 Computer Vision
 
 - **[yolov5-license-plate-recognition](https://github.com/HyeonBin0118/yolov5-license-plate-recognition)** — YOLOv5 기반 실시간 번호판 탐지 + PaddleOCR 한글 인식
