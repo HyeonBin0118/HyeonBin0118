@@ -46,6 +46,11 @@ RAG 성능 평가, 부하 테스트 기반 성능 개선, QLoRA 파인튜닝 실
   · Redis 캐싱 25% · 비동기 처리 93% 단축 · [🎬 영상](https://youtu.be/gNBGeOUz5qk)
   - ↳ **[mock-interview-ai](https://github.com/HyeonBin0118/mock-interview-ai)** — 음성 답변 기반 AI 모의 면접 파이프라인
     `FastAPI` `PostgreSQL` `Redis` `Docker` `Whisper` · [🎬 영상](https://youtu.be/cCh4mFKcWrI)
+    - ↳ **[interview-stt](https://github.com/HyeonBin0118/interview-stt)** — 개발자 면접에서 ‘추론’을 ‘출원’으로 잘못 받아쓰는 문제를 계기로 시작한 한국어 음성인식 실험  
+      `Whisper-base` `PyTorch` `Transformers` `Whisper API`  
+      · RTX 3060에서 직접 녹음한 12문장으로 디코더 파인튜닝 → 같은 화자의 새 녹음 12문장에서 **문자 오류율(CER) 13.36% → 6.88%**  
+      · 개발 용어 30개를 포함한 합성 음성 90개로 기본 모델과 API 비교 → 두 모델 모두에서 검토가 필요한 10문장 선별  
+      · 모의 면접 웹 앱에 기술명 표기 사전 적용 (`레디스 → Redis`, `큐로라 → QLoRA`)
   - ↳ **[job-agent-v3](https://github.com/HyeonBin0118/job-agent-v3)** — 채용공고 분석 + 자소서 생성 + 가설 검증
     `GPT-4o-mini` `Streamlit` · [🚀 Demo](https://job-agent-v3-yzhg5h4dlyceriez67kudz.streamlit.app/)
     - ↳ **[job-agent-v2](https://github.com/HyeonBin0118/job-agent-v2)** — 사이드바 UX + 자소서 커스터마이징 + AI 상담
